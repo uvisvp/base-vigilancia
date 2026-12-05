@@ -698,16 +698,16 @@
       "versao_gerador": "2026-10-20-produtos-irregulares-dados-abertos-v1"
     },
     "produtos_nao_regulados": {
-      "arquivo": "produtos_nao_regulados/lista.json",
-      "atualizado_na_fonte": "24/07/2024",
-      "categorias": 10,
-      "fonte": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/produtos-para-saude/produtos-nao-regulados",
-      "gerado_em": "2026-11-05T18:47:21.657019+00:00",
-      "observacao": "Produtos que não exigem notificação ou registro como dispositivo médico; as exceções de cada item ficam no texto.",
-      "registros": 244,
       "status": "ok",
+      "fonte": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/produtos-para-saude/produtos-nao-regulados",
       "tipo_fonte": "Página da Anvisa (gov.br)",
-      "versao_gerador": "2026-10-22-produtos-nao-regulados-v1"
+      "gerado_em": "2026-12-05T19:16:21.531700+00:00",
+      "atualizado_na_fonte": "24/07/2024",
+      "versao_gerador": "2026-10-22-produtos-nao-regulados-v1",
+      "registros": 244,
+      "categorias": 10,
+      "arquivo": "produtos_nao_regulados/lista.json",
+      "observacao": "Produtos que não exigem notificação ou registro como dispositivo médico; as exceções de cada item ficam no texto."
     },
     "saneantes": {
       "atualizado_em": "2026-11-30T22:17:07.280566+00:00",
