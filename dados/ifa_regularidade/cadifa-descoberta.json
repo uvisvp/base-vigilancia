@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-16T19:54:38.996200+00:00",
+  "gerado_em": "2026-12-07T23:22:07.462776+00:00",
   "painel_escolhido": "https://app.powerbi.com/view?r=eyJrIjoiOTQwZDZjZWEtNzUwNy00MTdhLTk3ZDEtN2VhNDM2ZDNhMTEzIiwidCI6ImI2N2FmMjNmLWMzZjMtNGQzNS04MGM3LWI3MDg1ZjVlZGQ4MSJ9",
   "pontuacao": 11,
   "entidade": "TA_DADOS_CADIFA",
@@ -25,23 +25,22 @@
   },
   "descoberta": {
     "visitados": [
-      "http://www.gov.br/anvisahttps://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-cadastro-dhn.docx",
       "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2021/nova-versao-do-manual-cadifa-de-procedimentos-administrativos",
       "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2023/saiba-como-agendar-reunioes-com-a-area-de-insumos-farmaceuticos-da-anvisa",
       "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2024/anvisa-publica-paineis-sobre-carta-de-adequacao-de-dossie-de-insumo-farmaceutico-ativo",
       "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2025/manual-cadifa-de-procedimentos-administrativos-confira-a-nova-versao",
       "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos",
+      "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/1-seminario-cadifa-2026-atualizacoes-da-coifa-parte-1.pdf/@@display-file/file",
+      "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/2-seminario-cadifa-2026-fluxos-de-analise.pdf/@@display-file/file",
+      "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/3-seminario-cadifa-2026-atualizacoes-da-coifa-parte-2.pdf/@@display-file/file",
+      "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/4-seminario-cadifa-2026-aspectos-da-qualidade.pdf/@@display-file/file",
       "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/manual-cadifa-de-procedimentos-adm-manual-f-anvisa-011-v-1.pdf/@@display-file/file",
       "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/manual-cadifa.pdf/",
       "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/os-58_2019.pdf/@@display-file/file",
-      "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf",
-      "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf/",
       "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf/@@display-file/file",
       "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/seminario-cadifa-2025-atualizacoes-relacionadas-a-cadifa.pdf/@@display-file/file",
-      "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/seminario-cadifa-2025-principais-itens-de-exigencia-e-modulo-3/@@display-file/file",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/cadifa",
-      "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-cadastro-dhn.docx/@@download/file",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-cadastro-dhn.docx/view",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-mudanca-do-detentor-da-cadifa-form-871-manual-f-anvisa-011-v-00/@@download/file",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-peticao-2-ifa.doc/view",
@@ -49,6 +48,7 @@
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-peticao-ifa.doc/view",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-parlatorio-coifa-rev00.docx/view",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/outros-documentos/lista-de-peticoes-relacionadas-a-cadifa",
+      "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/outros-documentos/lista-de-peticoes-relacionadas-a-cadifa/",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/outros-documentos/lista-de-peticoes-relacionadas-a-cadifa/view",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/outros-documentos/representacao-esquematica-de-submissao-do-difa",
       "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/outros-documentos/representacao-esquematica-de-submissao-do-difa/view",
@@ -78,7 +78,7 @@
         "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos",
         "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos",
         "nivel": 0,
-        "links": 114
+        "links": 117
       },
       {
         "url": "https://www.gov.br/anvisa/search?origem=keyword&SearchableText=Cadifa",
@@ -117,28 +117,28 @@
         "links": 35
       },
       {
-        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf/",
-        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf/",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf/@@display-file/file",
+        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf/@@display-file/file",
         "nivel": 1,
-        "links": 100
+        "links": 39
       },
       {
         "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-cadastro-dhn.docx/view",
         "url_final": "http://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-cadastro-dhn.docx",
         "nivel": 1,
-        "links": 97
+        "links": 100
       },
       {
         "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-peticao-cadifa.docx/view",
         "url_final": "http://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-peticao-cadifa.docx",
         "nivel": 1,
-        "links": 97
+        "links": 100
       },
       {
         "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-parlatorio-coifa-rev00.docx/view",
         "url_final": "http://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-parlatorio-coifa-rev00.docx",
         "nivel": 1,
-        "links": 100
+        "links": 97
       },
       {
         "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-mudanca-do-detentor-da-cadifa-form-871-manual-f-anvisa-011-v-00/@@download/file",
@@ -168,19 +168,31 @@
         "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/outros-documentos/sugestao-de-nome/view",
         "url_final": "http://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/outros-documentos/sugestao-de-nome",
         "nivel": 1,
-        "links": 97
+        "links": 100
       },
       {
-        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/seminario-cadifa-2025-atualizacoes-relacionadas-a-cadifa.pdf/@@display-file/file",
-        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/seminario-cadifa-2025-atualizacoes-relacionadas-a-cadifa.pdf/@@display-file/file",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/1-seminario-cadifa-2026-atualizacoes-da-coifa-parte-1.pdf/@@display-file/file",
+        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/1-seminario-cadifa-2026-atualizacoes-da-coifa-parte-1.pdf/@@display-file/file",
         "nivel": 1,
-        "links": 17
+        "links": 8
       },
       {
-        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/seminario-cadifa-2025-principais-itens-de-exigencia-e-modulo-3/@@display-file/file",
-        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/seminario-cadifa-2025-principais-itens-de-exigencia-e-modulo-3/@@display-file/file",
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/2-seminario-cadifa-2026-fluxos-de-analise.pdf/@@display-file/file",
+        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/2-seminario-cadifa-2026-fluxos-de-analise.pdf/@@display-file/file",
+        "nivel": 1,
+        "links": 5
+      },
+      {
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/3-seminario-cadifa-2026-atualizacoes-da-coifa-parte-2.pdf/@@display-file/file",
+        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/3-seminario-cadifa-2026-atualizacoes-da-coifa-parte-2.pdf/@@display-file/file",
         "nivel": 1,
         "links": 7
+      },
+      {
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/4-seminario-cadifa-2026-aspectos-da-qualidade.pdf/@@display-file/file",
+        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/4-seminario-cadifa-2026-aspectos-da-qualidade.pdf/@@display-file/file",
+        "nivel": 1,
+        "links": 6
       },
       {
         "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-peticao-ifa.doc/view",
@@ -231,34 +243,20 @@
         "links": 100
       },
       {
-        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf",
-        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf",
+        "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/outros-documentos/lista-de-peticoes-relacionadas-a-cadifa/",
+        "url_final": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/outros-documentos/lista-de-peticoes-relacionadas-a-cadifa/",
         "nivel": 2,
         "links": 100
-      },
-      {
-        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf/@@display-file/file",
-        "url_final": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/perguntas-e-respostas-ifa-rdc-359-2020.pdf/@@display-file/file",
-        "nivel": 2,
-        "links": 39
-      },
-      {
-        "url": "http://www.gov.br/anvisahttps://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-cadastro-dhn.docx",
-        "url_final": "http://www.gov.br/anvisahttps://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-cadastro-dhn.docx",
-        "nivel": 2,
-        "links": 3
-      },
-      {
-        "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-cadastro-dhn.docx/@@download/file",
-        "url_final": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/formularios-e-modelos/formulario-de-cadastro-dhn.docx/@@download/file",
-        "nivel": 2,
-        "links": 0
       }
     ],
     "erros": [
       {
         "url": "https://www.gov.br/anvisa/search?origem=keyword&SearchableText=insumo farmacêutico ativo",
         "erro": "InvalidURL: URL can't contain control characters. '/anvisa/search?origem=keyword&SearchableText=insumo farmacêutico ativo' (found at least ' ')"
+      },
+      {
+        "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/publicacoes-de-insumos-farmaceuticos/seminario-cadifa-2025-atualizacoes-relacionadas-a-cadifa.pdf/@@display-file/file",
+        "erro": "HTTPError: HTTP Error 401: Unauthorized"
       },
       {
         "url": "https://www.gov.br/anvisa/search?origem=keyword&SearchableText=área de insumos farmacêuticos",
