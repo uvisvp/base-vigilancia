@@ -16,10 +16,10 @@
   "norma_base": "Portaria SVS/MS 344/1998 - Anexo I",
   "norma_fonte": "RDC Anvisa 1.036/2026",
   "fonte_oficial": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo=&cod_menu=1696&cod_modulo=134&desItem=&desItemFim=&numeroAto=00001036&orgao=RDC%2FDC%2FANVISA%2FMS&pesquisa=true&seqAto=000&tipo=RDC&valorAno=2026",
-  "data_fonte": "Mon, 30 Nov 2026 22:41:50 GMT",
-  "gerado_em": "2026-11-30T22:41:50.338395+00:00",
+  "data_fonte": "Mon, 07 Dec 2026 22:59:39 GMT",
+  "gerado_em": "2026-12-07T22:59:40.043640+00:00",
   "listas": 9,
   "substancias": 476,
   "adendos": 101,
-  "sha256": "df0c6995e85ad2562fb23aff5a0152e52876df33b30484d360fcb14aaf35ef0b"
+  "sha256": "2fd46fc13a0f833ba360add35340b35dbf7796f32affd719d3388d64a5f0af33"
 }
