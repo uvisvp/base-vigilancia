@@ -1,6 +1,6 @@
 {
   "schema": "cadifa-v1",
-  "gerado_em": "2026-12-07T23:22:07.462776+00:00",
+  "gerado_em": "2026-12-15T07:08:19.689631+00:00",
   "fonte_oficial": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2024/anvisa-publica-paineis-sobre-carta-de-adequacao-de-dossie-de-insumo-farmaceutico-ativo",
   "pagina_oficial_cadifa": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos/cadifa",
   "painel_oficial": "https://app.powerbi.com/view?r=eyJrIjoiOTQwZDZjZWEtNzUwNy00MTdhLTk3ZDEtN2VhNDM2ZDNhMTEzIiwidCI6ImI2N2FmMjNmLWMzZjMtNGQzNS04MGM3LWI3MDg1ZjVlZGQ4MSJ9",
@@ -30,7 +30,7 @@
     "numero_cadifa_explicito",
     "revisao_cadifa_explicita"
   ],
-  "total": 900,
+  "total": 901,
   "registros": [
     {
       "DS_APRESENTACAO_PRODUTO": "001",
@@ -10600,6 +10600,24 @@
     },
     {
       "DS_APRESENTACAO_PRODUTO": "001",
+      "NU_PROCESSO": "25351742566202358",
+      "DS_ASSUNTO": "CADIFA - Solicitação de CADIFA Associada | Associated CADIFA Application",
+      "DS_SITUACAO_APRESENTACAO": "Deferida",
+      "CO_ASSUNTO": "11637",
+      "NU_EXPEDIENTE": "1220409235",
+      "NO_INSUMO_MINUSC": "cloridrato  de ondansetrona di-hidratado",
+      "NO_RAZAO_SOCIAL_MAISC": "Ipca Laboratories Ltd.",
+      "ifa": "cloridrato  de ondansetrona di-hidratado",
+      "detentor": "Ipca Laboratories Ltd.",
+      "processo": "25351742566202358",
+      "expediente": "1220409235",
+      "assunto": "CADIFA - Solicitação de CADIFA Associada | Associated CADIFA Application",
+      "codigo_assunto": "11637",
+      "situacao": "Deferida",
+      "apresentacao": "001"
+    },
+    {
+      "DS_APRESENTACAO_PRODUTO": "001",
       "NU_PROCESSO": "25351745532202153",
       "DS_ASSUNTO": "CADIFA - Solicitação de CADIFA Associada | Associated CADIFA Application",
       "DS_SITUACAO_APRESENTACAO": "Cancelada",
@@ -16233,5 +16251,5 @@
       "apresentacao": "006"
     }
   ],
-  "sha256_conteudo": "e41e5ea1e780a473e7adb7f6c8096e58393064f4b293e63beeb1ec8bfe113918"
+  "sha256_conteudo": "53f60b2d19730a304d7538e4319c78cc0387b0ae31e699e077b5d4f1e6bccd7b"
 }
