@@ -1,6 +1,6 @@
 {
   "versao": 3,
-  "gerado_em": "2026-12-07T22:44:47.159553+00:00",
+  "gerado_em": "2026-12-15T06:31:03.014609+00:00",
   "fonte_primaria": "https://dados.anvisa.gov.br/dados/CONSULTAS/EMPRESA_FISCALIZACAO_PRODUTO/TA_CONSULTA_FUNCIONAMENTO_EMPRESA_NACIONAL.CSV",
   "fonte_enriquecimento": "https://dados.anvisa.gov.br/dados/CONSULTAS/EMPRESA_FISCALIZACAO_PRODUTO/TA_CONSULTA_FUNCIONAMENTO_EMPRESA_NACIONAL.CSV",
   "dicionario_oficial": "https://dados.anvisa.gov.br/dados/CONSULTAS/EMPRESA_FISCALIZACAO_PRODUTO/Documentacao_e_Dicionario_de_Dados_Certificado_AFE.pdf",
@@ -152,37 +152,37 @@
     "historico_de_eventos"
   ],
   "regra": "Nenhum tipo AFE/AE, situação ou publicação é inferido pelo formato do número. O tipo decorre exclusivamente de ST_AUTORIZACAO_ESPECIAL e a situação exclusivamente de ATIVO, ambos documentados pela Anvisa.",
-  "linhas_fonte": 355053,
-  "registros_locais": 355053,
-  "vinculos_enriquecidos": 355053,
+  "linhas_fonte": 355284,
+  "registros_locais": 355284,
+  "vinculos_enriquecidos": 355284,
   "linhas_fonte_sem_vinculo": 0,
   "vinculos_ambiguos_descartados": 0,
   "metodos_vinculo": {
-    "processo+autorizacao+cnpj": 355053
+    "processo+autorizacao+cnpj": 355284
   },
   "cobertura": {
-    "total_autorizacoes": 355053,
-    "vinculos_enriquecidos": 355053,
+    "total_autorizacoes": 355284,
+    "vinculos_enriquecidos": 355284,
     "sem_vinculo_enriquecimento": 0,
-    "com_tipo": 355053,
-    "com_situacao": 355053,
-    "com_data_autorizacao": 354407,
-    "com_data_publicacao": 355053,
-    "com_data_cancelamento": 135208,
-    "com_data_carga_fonte": 355049,
-    "com_atividade": 355052,
-    "com_classe": 355053,
-    "com_autorizacao_nova": 323937,
-    "afe": 330881,
-    "ae": 24172,
-    "ativas": 219845,
-    "inativas": 135208
+    "com_tipo": 355284,
+    "com_situacao": 355284,
+    "com_data_autorizacao": 354638,
+    "com_data_publicacao": 355284,
+    "com_data_cancelamento": 135232,
+    "com_data_carga_fonte": 355280,
+    "com_atividade": 355283,
+    "com_classe": 355284,
+    "com_autorizacao_nova": 324167,
+    "afe": 331104,
+    "ae": 24180,
+    "ativas": 220052,
+    "inativas": 135232
   },
   "fragmentacao": {
     "fragmentos_principais": 981,
     "fragmentos_atividade": 981,
-    "maior_fragmento_principal": 4317915,
-    "maior_fragmento_atividade": 3715867
+    "maior_fragmento_principal": 4324952,
+    "maior_fragmento_atividade": 3722422
   },
   "casos_teste": "afe_ae_casos_teste.json"
 }
