@@ -1,12 +1,12 @@
 {
   "schema": "manifesto-regulatorio-v1",
-  "gerado_em": "2026-12-15T07:03:31.096823+00:00",
+  "gerado_em": "2026-12-21T19:19:51.915893+00:00",
   "bases": {
     "legislacao_hierarquica": {
       "status": "ok",
       "arquivo": "dados/legislacao_v12/manifest.json",
       "schema": "legislacao-hierarquica-v12",
-      "sha256": "f683af0f35641c956892ba7ed8ec31b1c1aa5200dd936a816e0f11e6a7e1d9df",
+      "sha256": "85325b5c0ca3f1ad47249fa28edfae31d21ef53f4a0a65078a877302b7b7e2b8",
       "normas": 72,
       "curados": 3
     },
@@ -118,7 +118,7 @@
       "status": "ok",
       "arquivo": "dados/controlados_portaria344/manifest.json",
       "schema": "controlados-portaria344-v2",
-      "sha256": "e9e5729082a85a672ca2bb6a173d7da646f4e4e70b7db6a45d08a76f623709ae",
+      "sha256": "3a3fb8dbf5cbf7447c8ff820b85ffab8e36542fe31b6c46920fd04b0b24e2806",
       "escopo": "operacional",
       "listas_incluidas": [
         "A1",
@@ -135,7 +135,7 @@
       "substancias": 476,
       "adendos": 101,
       "norma_fonte": "RDC Anvisa 1.036/2026",
-      "data_fonte": "Tue, 15 Dec 2026 06:47:06 GMT"
+      "data_fonte": "Mon, 21 Dec 2026 19:10:04 GMT"
     },
     "roteiro_drogaria": {
       "status": "ok",
