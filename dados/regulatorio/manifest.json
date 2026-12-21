@@ -1,12 +1,12 @@
 {
   "schema": "manifesto-regulatorio-v1",
-  "gerado_em": "2026-12-21T19:24:38.033781+00:00",
+  "gerado_em": "2026-12-21T19:26:29.177932+00:00",
   "bases": {
     "legislacao_hierarquica": {
       "status": "ok",
       "arquivo": "dados/legislacao_v12/manifest.json",
       "schema": "legislacao-hierarquica-v12",
-      "sha256": "62ba0876d52994d5f4c99462f1a812ddb556963d870ba016c17fd7aad2d2664e",
+      "sha256": "97b8cb64b827c8e86fc58a48212064345bbf3a0dea4f265670d92b2d429f9c2d",
       "normas": 72,
       "curados": 3
     },
