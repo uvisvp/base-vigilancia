@@ -1,6 +1,6 @@
 {
   "schema": "ifa-regularidade-manifest-v1",
-  "gerado_em": "2026-12-15T07:08:19.689631+00:00",
+  "gerado_em": "2026-12-22T02:45:09.608396+00:00",
   "fontes": {
     "cbpf_ifa": {
       "arquivo": "cbpf_ifa.json",
@@ -14,8 +14,8 @@
       "arquivo": "cadifa.json",
       "fonte_oficial": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2024/anvisa-publica-paineis-sobre-carta-de-adequacao-de-dossie-de-insumo-farmaceutico-ativo",
       "painel_oficial": "https://app.powerbi.com/view?r=eyJrIjoiOTQwZDZjZWEtNzUwNy00MTdhLTk3ZDEtN2VhNDM2ZDNhMTEzIiwidCI6ImI2N2FmMjNmLWMzZjMtNGQzNS04MGM3LWI3MDg1ZjVlZGQ4MSJ9",
-      "total": 901,
-      "sha256": "53f60b2d19730a304d7538e4319c78cc0387b0ae31e699e077b5d4f1e6bccd7b",
+      "total": 918,
+      "sha256": "a00015fd734a74714e650e138fa283cbbbb62d8bdb3ebe1489b6d8805494fc9f",
       "mapa_campos": {
         "ifa": "NO_INSUMO_MINUSC",
         "detentor": "NO_RAZAO_SOCIAL_MAISC",
