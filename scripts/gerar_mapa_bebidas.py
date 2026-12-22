@@ -22,7 +22,7 @@ from collections import defaultdict, Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-import requests
+from rede import baixar
 
 URL = "https://dados.agricultura.gov.br/dataset/52a01565-72d6-410e-b21b-64035831a7be/resource/8ef7a4fc-f9d9-495b-b3ae-a2ffe931ff82/download/sipeagrovinhosebebidas.csv"
 DEST = Path("dados/mapa/bebidas")
@@ -76,7 +76,7 @@ def add(indice, chave, ref):
 
 def main():
     print("Baixando fonte oficial MAPA...")
-    r = requests.get(URL, timeout=180)
+    r = baixar(URL)
     r.raise_for_status()
     raw = r.content
     fonte_sha = sha256_bytes(raw)

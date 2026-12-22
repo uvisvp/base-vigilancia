@@ -131,9 +131,7 @@ def sha_obj(o):
     return hashlib.sha256(json.dumps(o, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
-def main():
-    SAIDA.mkdir(parents=True, exist_ok=True)
-    urls, desc_meta = descobrir_powerbi_cadifa()
+def avaliar_paineis(urls):
     candidatos = []
     for url in urls:
         try:
@@ -142,6 +140,39 @@ def main():
             candidatos.append(d)
         except Exception as e:
             print("Candidato ignorado:", url, type(e).__name__, e)
+    return candidatos
+
+
+def painel_anterior():
+    try:
+        url = json.loads((SAIDA / "cadifa-descoberta.json").read_text(encoding="utf-8")).get("painel_escolhido") or ""
+    except (OSError, ValueError):
+        return ""
+    return url if url.startswith("https://app.powerbi.com/") else ""
+
+
+def main():
+    SAIDA.mkdir(parents=True, exist_ok=True)
+    import time
+    candidatos, desc_meta = [], {}
+    for tentativa in range(1, 4):
+        urls, desc_meta = descobrir_powerbi_cadifa()
+        for erro in desc_meta.get("erros", []):
+            print("Página não lida:", erro["url"], "|", erro["erro"])
+        candidatos = avaliar_paineis(urls)
+        if candidatos:
+            break
+        print(f"Nenhum painel nas páginas da Anvisa (tentativa {tentativa}/3).")
+        if tentativa < 3:
+            time.sleep(120)
+    if not candidatos:
+        # As páginas do gov.br às vezes não abrem para o servidor do GitHub. O último painel
+        # usado também veio delas; ele passa pelas mesmas verificações de entidade e campos.
+        anterior = painel_anterior()
+        if anterior:
+            print("Usando o último painel encontrado nas páginas oficiais:", anterior)
+            candidatos = avaliar_paineis([anterior])
+            desc_meta["origem_painel"] = "último painel localizado em página oficial"
     if not candidatos:
         raise RuntimeError("Painel CADIFA não localizado a partir das páginas oficiais da Anvisa")
     candidatos.sort(key=lambda x: x.get("pontuacao_cadifa", 0), reverse=True)
