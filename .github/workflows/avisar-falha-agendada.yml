@@ -28,6 +28,7 @@ on:
       - Atualizar manifesto regulatório
       - Atualizar CNES
       - Atualizar produtos não regularizados como dispositivos médicos
+      - Vigiar normas
 
 permissions:
   issues: write

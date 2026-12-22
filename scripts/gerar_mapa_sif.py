@@ -29,7 +29,7 @@ from collections import defaultdict, Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-import requests
+from rede import baixar
 
 URL_PRINCIPAL = (
     "https://dados.agricultura.gov.br/dataset/"
@@ -151,12 +151,12 @@ def add(idx, chave, ref):
 
 def main():
     print("Baixando fonte principal SIF...")
-    r1 = requests.get(URL_PRINCIPAL, timeout=180)
+    r1 = baixar(URL_PRINCIPAL)
     r1.raise_for_status()
     raw1 = r1.content
 
     print("Baixando relatório complementar SIF...")
-    r2 = requests.get(URL_RELATORIO, timeout=180)
+    r2 = baixar(URL_RELATORIO)
     r2.raise_for_status()
     raw2 = r2.content
 
