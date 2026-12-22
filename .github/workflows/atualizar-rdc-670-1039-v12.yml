@@ -1,9 +1,8 @@
 name: Atualizar RDC 670 e 1039 no v12 - executar
 
 on:
+  # Sem pull_request: este workflow grava na main e publicaria o PR antes da aprovação.
   workflow_dispatch:
-  pull_request:
-    branches: [main]
   push:
     branches: [main]
     paths:
