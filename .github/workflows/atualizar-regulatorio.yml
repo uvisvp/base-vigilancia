@@ -3,6 +3,7 @@ name: Atualizar manifesto regulatório
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - "scripts/estruturar_legislacao.py"
       - "scripts/gerar_manifesto_regulatorio.py"

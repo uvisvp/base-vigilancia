@@ -3,6 +3,7 @@ name: Atualizar IN 75/2020 completa
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - 'scripts/baixar_in75_2020.py'
       - 'scripts/estruturar_legislacao.py'
