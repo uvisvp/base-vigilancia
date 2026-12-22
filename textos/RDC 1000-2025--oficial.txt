@@ -54,7 +54,9 @@ CAPÍTULO IV
 DAS DISPOSIÇÕES FINAIS
 Art. 16. A Anvisa disponibilizará o SNCR para a requisição de numeração para a emissão eletrônica dos receituários eletrônicos de que trata esta Resolução, bem como o respectivo registro de utilização, até 30 de setembro de 2026.
 Art. 17. O descumprimento dos requisitos para utilização do SNCR acarretará a imediata suspensão do acesso do serviço de prescrição eletrônica ao Sistema.
-Art. 18. As Receitas de Controle Especial e as Receitas sujeitas à retenção emitidas sem a numeração do SNCR poderão ser aceitas por até 30 (trinta) dias após o início da disponibilização do registro de utilização desses receituários no SNCR.
+Art. 18. As Receitas de Controle Especial e as Receitas sujeitas à retenção poderão ser emitidas eletronicamente sem a numeração do SNCR até 3 de março de 2027.
+§ 1º Os receituários emitidos nos termos do caput poderão ser aceitos pelos estabelecimentos dispensadores durante o respectivo prazo de validade, observadas as disposições da Portaria SVS/MS nº 344, de 12 de maio de 1998, da RDC nº 471, de 23 de fevereiro de 2021, ou de normas que vierem a substituí-las.
+§ 2º A partir de 4 de março de 2027, as Receitas de Controle Especial e as Receitas sujeitas à retenção emitidas em meio eletrônico deverão conter, obrigatoriamente, a numeração fornecida pelo SNCR.
 Art. 19. As Notificações de Receita impressas pela autoridade sanitária competente até a data de vigência desta Resolução poderão ser distribuídas e utilizadas por prazo indeterminado.
 Art. 20. O disposto nesta Resolução não elide, no que couber, a obrigatoriedade de cumprimento dos demais requisitos estabelecidos pela Portaria SVS/MS nº 344, de 12 de maio de 1998, pela Portaria nº 6, de 29 de janeiro de 1999, pela Resolução da Diretoria Colegiada - RDC nº 11, de 11 de março de 2011, pela Resolução da Diretoria Colegiada - RDC nº 471, de 23 de fevereiro de 2021, e pela Resolução da Diretoria Colegiada - RDC nº 873, de 27 de maio de 2024, ou normas que vierem a substituí-las.
 Art. 21. A Portaria SVS/MS nº 344, de 12 de maio de 1998, passa a vigorar com as seguintes alterações:
