@@ -1,0 +1,44 @@
+name: Publicar site comprimido
+
+# Publica a base com os JSON comprimidos (scripts/empacotar_site.py). Fica desligado até:
+#   1. Settings > Pages > Source: GitHub Actions
+#   2. Settings > Secrets and variables > Actions > Variables: PAGES_COMPRIMIDO = sim
+# Para voltar atrás: Source: Deploy from a branch (main, raiz) e apagar a variável.
+# Commits feitos pelos robôs não disparam "push"; por isso há também a publicação diária.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "20 22 * * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar-site
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: vars.PAGES_COMPRIMIDO == 'sim'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/empacotar_site.py "$RUNNER_TEMP/site"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+      - id: pages
+        uses: actions/deploy-pages@v4
+        with:
+          timeout: 1200000
