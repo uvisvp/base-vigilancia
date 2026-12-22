@@ -1,28 +1,36 @@
 {
   "norma": "RDC 1000-2025",
   "fonte_oficial": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00001000&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2025",
-  "consultado_em": "2026-09-06T00:56:39.315590+00:00",
+  "consultado_em": "2026-12-22T10:07:17.988022+00:00",
   "data_fonte": "2025-12-11",
   "tipo_data_fonte": "data_do_ato; consolidação sem data oficial declarada",
-  "sha256_fonte": "479109d383668d89d93164fcfc2a995a773153a6d0212ea781d20a9122b60071",
-  "sha256_texto": "bbc314e4814220129daafebdc8be487f9cebfbafaae9885cd4a80cfbdd35b195",
+  "sha256_fonte": "7753c9a46a2a81b3140221139b55276fbee52f4385631944e6cdc1eb7ab59bd2",
+  "sha256_texto": "ae18e343599458201d08179cf7056def41a0a79df53cec56f08c76b2eb1f9a8c",
   "alteracoes_encontradas": [
-    "(Redação dada pela Resolução da Diretoria Colegiada Anvisa nº 1.028, de 01/06/2026)"
+    "(Redação dada pela Resolução da Diretoria Colegiada Anvisa nº 1.028, de 01/06/2026)",
+    "(Redação dada pela Resolução da Diretoria Colegiada Anvisa nº 1.046, de 29/10/2026)",
+    "(Incluído pela Resolução da Diretoria Colegiada Anvisa nº 1.046, de 29/10/2026)"
   ],
   "status_vigencia": "vigente_com_alteracoes",
   "texto": "textos\\RDC 1000-2025--oficial.txt",
-  "data_processamento": "2026-09-06T00:58:23.591952+00:00",
+  "data_processamento": "2026-12-22T10:07:17.988022+00:00",
   "schema": "proveniencia-legislativa-v1",
   "estruturar_alineas": true,
   "escopo_validacao": "dispositivos vinculados ao roteiro de drogaria; anexos e demais usos exigem revisão própria",
   "vigente_desde": "2026-02-13",
   "regra_transicao": {
-    "norma_alteradora": "RDC 1028-2026",
+    "norma_alteradora": "RDC 1046-2026",
     "prazo_disponibilizacao": "2026-09-30",
-    "operacional_desde": null,
-    "dias_aceitacao_sem_numero_apos_inicio": 30,
-    "fonte_oficial": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/sncr-anvisa-inicia-etapa-de-integracao-com-sistemas-de-prescricao-eletronica-e-amplia-prazo-para-implementacao",
-    "verificado_em": "2026-09-06",
-    "nota": "Prazo de disponibilização não comprova operação. Requisitos dependentes de SNCR permanecem sem geração automática de infração até atualização oficial da data operacional."
+    "operacional_desde": "2026-09-30",
+    "emissao_sem_numero_ate": "2027-03-03",
+    "numeracao_obrigatoria_desde": "2027-03-04",
+    "receituarios_abrangidos": [
+      "Receita de Controle Especial",
+      "Receita sujeita à retenção"
+    ],
+    "fonte_oficial": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00001046&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2026",
+    "fonte_operacao": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/inicio-de-nova-etapa-do-sncr-o-que-muda-a-partir-de-30-de-setembro",
+    "verificado_em": "2026-12-22",
+    "nota": "A etapa eletrônica do SNCR funciona desde 30/09/2026. Receita de Controle Especial e receita sujeita à retenção eletrônicas emitidas sem numeração até 03/03/2027 são aceitas durante a validade (art. 18, § 1º). A regra não abrange as Notificações de Receita, que no meio eletrônico dependem da numeração do SNCR desde o início."
   }
 }

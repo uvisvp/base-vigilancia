@@ -1,12 +1,12 @@
 {
   "schema": "manifesto-regulatorio-v1",
-  "gerado_em": "2026-12-22T02:43:33.055381+00:00",
+  "gerado_em": "2026-12-22T10:07:37.184882+00:00",
   "bases": {
     "legislacao_hierarquica": {
       "status": "ok",
       "arquivo": "dados/legislacao_v12/manifest.json",
       "schema": "legislacao-hierarquica-v12",
-      "sha256": "699925732fce45a075bf6ff7c91174c372b1f5530a45563a96276befb828b4a3",
+      "sha256": "67d6c401eb0d91fb072ac7e9578dedd9caa2e76969d3fe804102afe52cc1f691",
       "normas": 72,
       "curados": 3
     },
@@ -141,7 +141,7 @@
       "status": "ok",
       "arquivo": "dados/roteiros/drogaria.json",
       "schema": "roteiro-estruturado-v1",
-      "sha256": "9c0867e42f11c8ec3672322dbb06a523e0033b16f2aaafafa8708729a1e4d6d1",
+      "sha256": "9fce381cc9c95aa7cb6f40193b495f4a812803cb8de903c1c9b52ec50b2538db",
       "registros": 304,
       "versao": "drogaria-2026.09.06-3",
       "cards": 8,
