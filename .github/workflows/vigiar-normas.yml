@@ -1,0 +1,76 @@
+name: Vigiar normas
+
+# Confere toda semana, nas fontes oficiais, o texto e a situação das normas do banco v12.
+# Cada mudança vira uma issue com o que saiu, o que entrou e os roteiros que citam a norma.
+# O banco legislativo não é alterado: a decisão é da equipe.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "10 12 * * 2"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: vigiar-normas
+  cancel-in-progress: false
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            fontes
+            dados/legislacao_v12
+
+      - name: Baixar o app, para saber que roteiros citam a norma
+        uses: actions/checkout@v4
+        with:
+          repository: uvisvp/roteiros
+          path: app-roteiros
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python -m pip install requests beautifulsoup4 pypdf
+
+      - name: Comparar com as fontes oficiais
+        run: python scripts/vigiar_normas.py --saida "$RUNNER_TEMP/vigia" --roteiros app-roteiros --gravar
+
+      # As issues vêm antes do retrato: se esta etapa falhar, a mudança é avisada na próxima execução.
+      - name: Abrir uma issue por norma alterada
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs'), dir = process.env.RUNNER_TEMP + '/vigia';
+            const alvo = {owner: context.repo.owner, repo: context.repo.repo};
+            const abertas = await github.paginate(github.rest.issues.listForRepo, {...alvo, state: 'open', labels: 'norma-mudou', per_page: 100});
+            for (const f of fs.readdirSync(dir).filter(f => f !== 'resumo.json')) {
+              const {titulo, corpo} = JSON.parse(fs.readFileSync(dir + '/' + f, 'utf8'));
+              const ja = abertas.find(i => i.title === titulo);
+              if (ja) await github.rest.issues.createComment({...alvo, issue_number: ja.number, body: corpo});
+              else await github.rest.issues.create({...alvo, title: titulo, body: corpo, labels: ['norma-mudou']});
+            }
+            const r = JSON.parse(fs.readFileSync(dir + '/resumo.json', 'utf8'));
+            await core.summary.addRaw('```json\n' + JSON.stringify(r, null, 1) + '\n```').write();
+
+      - name: Guardar o retrato das fontes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fontes/vigia_normas
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit -m "Vigia das normas: retrato das fontes oficiais"
+          for tentativa in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          git push origin HEAD:main

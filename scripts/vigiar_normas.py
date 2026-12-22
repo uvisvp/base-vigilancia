@@ -35,7 +35,7 @@ FALHAS_TOLERADAS = 0.3   # acima disso o problema é geral (rede ou site) e a ex
 # O AnvisaLegis usa ş, ă, ŕ… no lugar de º, ã, à nos títulos e em parte do texto.
 TROCAS = str.maketrans({"ă": "ã", "ş": "º", "ţ": "þ", "ŕ": "à", "ę": "ê", "ő": "õ", "ń": "ñ",
                         "Ă": "Ã", "Ş": "ª", "Ŕ": "À", "Ę": "Ê", "Ő": "Õ", "Ů": "Ù", "ů": "ù", "\xa0": " "})
-RUIDO = re.compile(r"Redações Anteriores|Veja Também|Série Histórica|COPIAR LINK|CRIAR TAGS|"
+RUIDO = re.compile(r"Carregando(?:\.\.\.)?|Redações Anteriores|Veja Também|Série Histórica|COPIAR LINK|CRIAR TAGS|"
                    r"IMPRIMIR PDF|(?:VER|FECHAR) NOTAS DE ALTERAÇÃO|Ver mais detalhes", re.I)
 NOTA = re.compile(r"\((?:Redação dada|Incluíd|Revogad|Alterad|Acrescid|Vide|Acrescentad|Renumerad|Retificad|Suprimid)[^()]*(?:\([^()]*\)[^()]*)*\)", re.I)
 
@@ -58,7 +58,7 @@ def separa(texto: str) -> tuple[str, str]:
 
 def situacao(cab: str) -> str:
     c = cab.upper()
-    if "REVOGAD" in c:
+    if re.search(r"\bREVOGAD[OA]\b", c):   # "Revogador" é o ato que revoga outros
         return "revogada"
     if "VIGENTE COM ALTERA" in c:
         return "vigente com alterações"
@@ -145,8 +145,8 @@ def corpo_issue(nome: str, url: str, antes: dict, agora: dict, d: dict, usos: li
         L += ["### Roteiros que citam a norma", ""]
         if usos:
             for u in usos:
-                marcados = [a for a in u["artigos"] if a in arts]
-                L.append(f"- **{u['roteiro']}**: {u['citacoes']} citação(ões)" + (f"; **cita artigo alterado: {', '.join(marcados)}**" if marcados else ""))
+                marcados = [x for x in u["artigos"] if x in {a.replace(".", "") for a in arts}]
+                L.append(f"- {u['roteiro']}" + (f" — **cita artigo alterado: {', '.join(marcados)}**" if marcados else ""))
         else:
             L.append("Nenhuma citação localizada nos roteiros publicados.")
         L.append("")
@@ -227,7 +227,10 @@ def main() -> int:
     for n, ret in ok.items():
         arq = RETRATOS / (slug(n) + ".json")
         if not arq.exists():
-            if sum(map(len, ret["frases"])) < 500:
+            # primeira vez: compara com o texto guardado no banco
+            guardado = BASE / str(normas[n]["proveniencia"].get("texto") or "").replace("\\", "/")
+            minimo = 0.5 * len(guardado.read_text(encoding="utf-8")) if guardado.is_file() else 500
+            if sum(map(len, ret["frases"])) < minimo:
                 quedas[n] = "a página não traz mais o texto da norma"
                 continue
             novas.append(n)
