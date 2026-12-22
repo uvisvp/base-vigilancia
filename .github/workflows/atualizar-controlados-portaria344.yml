@@ -3,6 +3,7 @@ name: Atualizar listas da Portaria 344/98
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - "scripts/gerar_listas_controlados.py"
       - ".github/workflows/atualizar-controlados-portaria344.yml"
